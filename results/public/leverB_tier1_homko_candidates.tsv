@@ -1,0 +1,20 @@
+gene	loeuf	n_mis_non_edge	n_true_lof	mis_to_lof	hc_plof_hom_total	hc_plof_hom_variants	ot_mouse_lethal	af_3d_compact_ratio	af_3d_cluster_pval	v1_final_score	clinvar_phenotypes	forensic_audit_status
+GFAP	0.991	62	0	62.0	13.0	2.0	False	0.706	0.001	11.8359	Alexander disease ; GFAP-related disorder ; Inborn genetic diseases	BLIND_CLINICAL_REDISCOVERY (Ionis Phase 3 ASO - Alexander disease)
+MYOC	1.343	46	1	23.0	4.0	3.0	False	0.552	0.001	9.8117	Open-angle glaucoma ; Glaucoma 1, open angle, A ; MYOC-related disorder	PASS_AUTOMATED_FILTERS
+COMP	1.073	135	2	45.0	1.0	1.0	False	0.785	0.001	9.283	Pseudoachondroplastic spondyloepiphyseal dysplasia syndrome ; Multiple epiphyseal dysplasia type 1 ; COMP-related disorder	PASS_AUTOMATED_FILTERS
+CRYBA4	1.238	3	0	3.0	39.0	4.0	False	0.539	0.04396	5.2943	Cataract 23 ; CRYBA4-related disorders ; Early-onset non-syndromic cataract	PASS_AUTOMATED_FILTERS
+NLRC4	0.948	10	1	5.0	2.0	2.0	False	0.312	0.001	3.9296	Periodic fever-infantile enterocolitis-autoinflammatory syndrome ; Familial cold autoinflammatory syndrome 4 ; Autoinflammatory syndrome	SURVIVOR (2 MANE mid-gene hom-KOs; PDB 4KXF 3D hotspot p=0.001)
+P2RX2	1.276	3	0	3.0	34.0	3.0	False			3.8754	Autosomal dominant nonsyndromic hearing loss 41 ; P2RX2-related disorders ; P2RX2-related disorder	PASS_AUTOMATED_FILTERS
+CRYGD	1.796	7	2	2.333	38.0	1.0	False	0.862	0.22278	3.7201	Aculeiform cataract ; Cataract 4 multiple types ; CRYGD-related disorder	PASS_AUTOMATED_FILTERS
+H4C5	1.98	8	0	8.0	1.0	1.0	False	0.998	0.47153	3.5448	Tessadori-Van Haaften neurodevelopmental syndrome 3 ; H4C5-related disorder	PASS_AUTOMATED_FILTERS
+TNNI3K	1.404	3	0	3.0	7.0	5.0	False	0.975	0.44256	3.0437	Atrial conduction disease ; TNNI3K-related disorder ; Cardiovascular phenotype	SURVIVOR (7 MANE hom-KOs incl. 65-70yo; cardioprotective mouse KO)
+PSTPIP1	1.42	3	0	3.0	6.0	2.0	False			2.9664	Pyogenic arthritis-pyoderma gangrenosum-acne syndrome ; PSTPIP1-related disorder ; Hyperzincemia and hypercalprotectinemia	SURVIVOR (6 splice-null hom-KOs incl. 50-55yo adult)
+H4C3	1.955	8	1	4.0	1.0	1.0	False	1.382	0.93606	2.8003	Tessadori-van Haaften neurodevelopmental syndrome 1 ; HIST1H4C-associated disorder ; HIST1H4C-related disorders	PASS_AUTOMATED_FILTERS
+CRYGS	0.881	4	0	4.0	1.0	1.0	False	0.426	0.02098	2.6689	Cataract 20 multiple types ; Retinitis pigmentosa	PASS_AUTOMATED_FILTERS
+SLC25A24	1.106	3	0	3.0	4.0	4.0	False			2.556	Fontaine progeroid syndrome ; Multiple congenital anomalies/dysmorphic syndrome-intellectual disability ; Dementia	PASS_AUTOMATED_FILTERS
+C1QTNF5	1.037	4	0	4.0	2.0	1.0	False			2.5312	Late-onset retinal degeneration ; C1QTNF5-related disorders ; Retinal dystrophy	QUARANTINED_BY_FORENSIC_AUDIT (bicistronic MFRP overlap + <30yo final-exon hom-KO)
+ANXA11	1.086	5	1	2.5	2.0	2.0	False			2.0121	Amyotrophic lateral sclerosis type 23 ; ANXA11-related disorder ; Amyotrophic lateral sclerosis	BLIND_CLINICAL_REDISCOVERY (n-Lorem/Silence ALS active; 60-65yo MANE hom-KO)
+TMEM63A	0.839	7	2	2.333	1.0	1.0	False	0.515	0.00999	1.9754	Leukodystrophy, hypomyelinating, 19, transient infantile ; Leukodystrophy	QUARANTINED_BY_FORENSIC_AUDIT (self-resolving pediatric course; pore LoF cluster)
+TRPM4	1.084	3	1	1.5	14.0	4.0	False	1.151	0.66434	1.7721	Progressive familial heart block type IB ; TRPM4-related disorder ; Erythrokeratodermia variabilis et progressiva 6	QUARANTINED_BY_FORENSIC_AUDIT (LoF causes Brugada/heart block)
+CASQ1	0.965	3	1	1.5	6.0	2.0	False	1.522	0.97303	1.4119	Myopathy due to calsequestrin and SERCA1 protein overload ; Myopathy with tubular aggregates	PASS_AUTOMATED_FILTERS
+WNK4	0.929	3	1	1.5	1.0	1.0	False	0.182	0.001	1.3628	Pseudohypoaldosteronism type 2B ; Renal tubulopathies ; WNK4-related disorder	QUARANTINED_BY_FORENSIC_AUDIT (well-controlled by generic thiazides)

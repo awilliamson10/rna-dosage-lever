@@ -1,0 +1,15 @@
+{
+  "n_total_genes": 19293,
+  "n_armB1_candidates": 175,
+  "n_armB2_candidates": 28,
+  "n_armB2_lof_tolerant": 11,
+  "auroc_overall_naive": 0.3458,
+  "auroc_overall_naive_cont": 0.3333,
+  "auroc_overall_mechanistic": 0.9,
+  "ap_overall_naive": 0.2998,
+  "ap_overall_mechanistic": 0.7727,
+  "auroc_armB1_naive": 0.4167,
+  "auroc_armB1_mechanistic": 1.0,
+  "auroc_armB2_naive": 0.275,
+  "auroc_armB2_mechanistic": 0.95
+}

@@ -1,0 +1,12 @@
+{
+  "n_genes_enriched": 223,
+  "gnomad_strict_ok": 207,
+  "gnomad_strict_missing": 16,
+  "auroc_naive": 0.3458,
+  "auroc_v1_hardened": 0.8958,
+  "ap_naive": 0.2998,
+  "ap_v1_hardened": 0.8399,
+  "n_tier1_novel_B1_homKO_viable_noDrug": 22,
+  "n_tier1_novel_B1_3Dcluster": 8,
+  "n_tier1_novel_B2_nmdEscape_viable_noDrug": 3
+}

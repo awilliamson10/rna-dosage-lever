@@ -1,0 +1,13 @@
+{
+  "total_poison_exons": 9814,
+  "hi_disease_genes_with_active_brain_or_liver_PE": 124,
+  "killed_by_overdose_danger_pTriplo_ge_0.75": 69,
+  "pct_killed_by_overdose_danger": 55.6,
+  "measured_in_CCLE_proteomics": 84,
+  "killed_by_proteostasis_buffering_IKEA_trap": 15,
+  "pct_of_measured_killed_by_buffering": 17.9,
+  "total_killed_by_overdose_OR_buffering": 81,
+  "pct_raw_HI_poison_exon_genes_that_are_traps": 65.3,
+  "clean_overdose_safe_conserved_winners": 7,
+  "clean_AND_empirically_proven_protein_scaling": 3
+}

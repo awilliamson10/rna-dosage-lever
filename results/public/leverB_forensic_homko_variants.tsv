@@ -1,0 +1,8 @@
+gene	variant_id	consequence	hgvsc	hgvsp	matches_MANE	hom_count	af	hom_ages
+ANXA11	10-80167304-G-A	stop_gained	c.571C>T	p.Arg191Ter	True	1	1.7e-05	
+ANXA11	10-80172832-TG-T	frameshift_variant	c.29del	p.Pro10GlnfsTer141	True	1	3e-06	60-65:1
+C1QTNF5	11-119339479-G-GC	frameshift_variant	c.583dup	p.Ala195GlyfsTer8	True	2	0.000541	<30:1
+NLRC4	2-32250858-T-A	stop_gained	c.1006A>T	p.Lys336Ter	True	1	6e-06	
+NLRC4	2-32250920-TTGATCAGCACTTCTCGGATGAGAGCCTGG-T	frameshift_variant	c.915_943del	p.Gln306GlyfsTer4	True	1	4.3e-05	
+PSTPIP1	15-76995403-A-T	splice_acceptor_variant	c.27-2A>T		False	2	0.000134	50-55:1
+PSTPIP1	15-77025319-G-A	splice_donor_variant	c.247+1G>A		True	4	0.000145	

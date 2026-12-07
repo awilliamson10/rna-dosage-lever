@@ -1,0 +1,34 @@
+# ==============================================================================
+# STRICT PRIVACY & DATA EXCLUSIONS
+# Keep all raw public downloads, API caches, and private lead-candidate
+# sequences/coordinates strictly local and untracked.
+# ==============================================================================
+
+# Raw downloaded datasets & API caches (reproducible via download scripts)
+data/
+*.gz
+*.tsv.gz
+*.fna.gz
+*.gff.gz
+*.pdb
+
+# PRIVATE: Untouched lead candidate coordinates, oligo sequences, & intermediate files
+results/deep_dive/
+results/*.tsv
+results/stage2_summary.json
+
+# PRIVATE: Target-specific lead candidate scripts (withheld pending wet-lab pilot)
+src/deep_dive_*.py
+src/verify_*.py
+src/fetch_gggenome_*.py
+src/analyze_hg38_*.py
+src/forensic_audit.py
+
+# Standard Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.venv/
+venv/
+*.log
